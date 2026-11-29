@@ -77,7 +77,7 @@ MEDICARE aims to:
 | 📈 Health Timeline | Healthcare activity history |
 | ☁️ Digital Health Vault | Centralized medical information |
 
-*AI-generated guidance is informational and does not replace professional medical advice.*
+
 
 ## 🔄 How the Platform Works
 
