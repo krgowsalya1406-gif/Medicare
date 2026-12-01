@@ -165,11 +165,6 @@ Our future roadmap includes:
 
 
 
-
-## 🎯  Project Objective
-
-To develop an intelligent, centralized, and user-friendly healthcare management platform that connects patients, doctors, and administrators while improving healthcare accessibility and simplifying everyday medical management through modern web technologies.
-
 ## 👩‍💻  Meet the Developer
 
 **K.R. Gowsalya**
