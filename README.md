@@ -21,7 +21,7 @@ Designed to bridge the gap between patients, doctors, and healthcare administrat
 
 From scheduling consultations to maintaining medical histories, the platform provides a centralized space to manage everyday healthcare activities.
 
-**One Platform. Multiple Healthcare Solutions. A Better Patient Experience.**
+
 
 ## 💎 Our Vision
 
