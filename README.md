@@ -33,7 +33,7 @@ MEDICARE aims to:
 - Reduce the complexity of managing medical information.
 - Improve communication between patients and healthcare providers.
 - Encourage proactive health management.
-- Make essential healthcare services easier to access.
+  
 
 ## 🧩  Smart Healthcare Ecosystem
 
